@@ -1,6 +1,6 @@
 # Menú: /function team:menu (requiere OP)
-# Marca a @s como admin hasta que salga del servidor: así los botones del menú
+# Marca a @s como admin por 2 minutos desde el último botón: así los botones del menú
 # pueden usar /trigger tf.act (sin la pantalla de "Confirm Command Execution").
-function team:ui/grant
+execute unless function team:ui/grant run return fail
 data remove storage team:tmp status
 function team:ui/main

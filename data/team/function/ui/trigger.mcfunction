@@ -7,6 +7,8 @@ scoreboard players operation #t team.forge = @s tf.act
 scoreboard players set @s tf.act 0
 # Solo para quien abrió el menú con /function team:menu (requiere OP)
 execute unless entity @s[tag=tf.admin] run return run scoreboard players reset @s tf.act
+# Cada botón renueva los 2 minutos
+scoreboard players set @s tf.time 2400
 scoreboard players enable @s tf.act
 data remove storage team:tmp status
 
